@@ -1,0 +1,120 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/index.json",
+    "type": "Collection",
+    "label": {
+        "none": [
+            "AccademiaMapsAll"
+        ]
+    },
+    "thumbnail": [
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/munsterromemapjacobs/757b3888f21e6a30b2780d5d598f2deb/full/300,253/0/default.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "height": 253,
+            "width": 300
+        }
+    ],
+    "items": [
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/munsterromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Der Statt Rom, from Cosmographei"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/maggimaupinromemapcambridge/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Disegno nuovo di Roma moderna"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/duperacromemapbritishlibrary/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Nova urbis Romae descriptio"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/vanvianenromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Novissima et accuratissima Romae veteris et novae tabula topographica delineatore"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/florimiromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Novissima urbis romae descriptio"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/faldaromemapbiasa/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Nuova pianta et alzata della città di Roma"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/tempestaromemapnatlibrarysweden/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Recens prout hodie iacet almae urbis Romae…(Pianta di Roma)"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/sandrartromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Recentis Romae ichnographia et hypsographia"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/reromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Roma con li forti"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/schedelromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Roma, from the Liber chronicarum (Nuremberg Chronicle)"
+                ]
+            }
+        },
+        {
+            "id": "https://Ennego.github.io/AccademiaMapsAll/iiif/ligorioromemapjacobs/manifest.json",
+            "type": "Manifest",
+            "label": {
+                "none": [
+                    "Urbis Romae, totius olim orbis domitricis, situs..."
+                ]
+            }
+        }
+    ]
+}
